@@ -3,9 +3,11 @@ import Base from '../layouts/Base.astro';
 import PostList from '../components/PostList.astro';
 import { livePosts } from '../lib';
 import { SITE } from '../config';
+import { CATEGORIES } from '../categories';
 const posts = await livePosts();
 ---
 <Base>
-  <section class="hero"><h1>{SITE.title}</h1><p>{SITE.description}</p></section>
+  <section class="hero"><h1>{SITE.title}</h1><p>{SITE.description}</p><p style="margin-top:8px">Independent essays on work, trust, capital and living between countries. <a href="/about/">About →</a></p></section>
+  <div class="chips">{Object.entries(CATEGORIES).map(([k, c]) => <a href={`/category/${k}/`}>{c.name}</a>)}</div>
   <PostList posts={posts} />
 </Base>

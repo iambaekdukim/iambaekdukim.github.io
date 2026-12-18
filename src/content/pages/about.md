@@ -1,9 +1,19 @@
 ---
 title: "About The Andes"
 date: "2026-03-01T02:10:22.000Z"
-updated: "2026-03-02T07:39:43.000Z"
-excerpt: "The Andes is an independent publication by someone who has spent a decade building things for other people — and is now building something for himself.  Written for anyone who has ever felt the gap between the life they'"
+updated: "2026-12-18T06:00:00.000Z"
+excerpt: "The Andes is a pen name and an independent publication: essays on work, trust, capital and living between countries."
 tags: []
 ---
 
-<p>The Andes is an independent publication by someone who has spent a decade building things for other people — and is now building something for himself.</p><p>Written for anyone who has ever felt the gap between the life they're living and the one they meant to build.</p><hr><h2 id="who-i-am">Who I Am</h2><p>My name means a mountain. And its range runs the entire length of one of the last divided nations on Earth — a spine that connects what politics has tried to separate.</p><p>I have been fortunate. More than I deserve, some days. Along the way, people from countries I'd barely heard of opened doors I didn't know existed, believed in something in me before I could see it myself, and shaped who I am in ways I'm still uncovering.</p><p>I carry that with me. It's not something you put down.</p><p>I'm at the age now where gratitude alone isn't enough. Where the only honest response to the opportunities I've been given is to actually do something with them. To stop preparing and start proving — to myself, first.</p><p>Now I want to find out what happens when I finally play my own game.</p><hr><h2 id="what-i-write-about">What I Write About</h2><p><strong>Building in Public</strong> — A real-time record of trying to build something of my own. The decisions, the doubts, the small wins and the setbacks — written as they happen, not after the fact.</p><p><strong>Side Hustle Lab</strong> — Every experiment documented in real time. What moved, what failed, what it actually cost and made. No retrospective gloss.</p><p><strong>Global BD &amp; Sales</strong> — What the inside of a deal really looks like. The silences, the pivots, the things that close rooms and the things that open them. The version they don't put in case studies.</p><p><strong>Korea Insider</strong> — A country the world thinks it understands and largely doesn't. Business, culture, and the gap between the two — from someone who has lived on both sides of it.</p><p><strong>The Mountain Stories</strong> — The personal thread running beneath everything else. Where all of this begins and, eventually, where it leads.</p><hr><h2 id="subscribe">Subscribe</h2><p>No algorithm between us. Just the work.</p><p><em>— The Andes</em><br></p>
+<p>The Andes is a pen name. The range runs the length of a continent and crosses seven countries without belonging to any one of them, which is roughly the vantage this site writes from.</p>
+<p>The writer has spent years on work that crosses borders: goods moving between strangers, contracts read in a second language, platforms trying to make people who will never meet trust each other. Most of what that work teaches never reaches a case study. Who pays when a promise breaks. Why a number without a date misleads. What a newcomer has to prove before anyone believes them.</p>
+<p>That is what you will find here, in essays that return to five questions:</p>
+<p><strong><a href="/category/owning-your-life/">Owning Your Life</a></strong>: freedom, meaning, and what we owe the people who opened doors for us.<br>
+<strong><a href="/category/builders-and-capital/">Builders &amp; Capital</a></strong>: how the people building this era decide, and what it costs everyone else.<br>
+<strong><a href="/category/ai-and-human-work/">AI &amp; Human Work</a></strong>: what stays human when software does more of the job.<br>
+<strong><a href="/category/ledger-of-trust/">The Ledger of Trust</a></strong>: how trust is earned between strangers, and who carries the bill when it fails.<br>
+<strong><a href="/category/borderless/">Borderless</a></strong>: belonging, migration, language, and living between cultures.</p>
+<p>Some essays begin with the news. More of them now begin with something seen firsthand, with names, companies and figures removed. The rule for both is the same: facts are checked and dated, and the opinions are mine to defend.</p>
+<p>No algorithm between us. Just the work.</p>
+<p><em>— The Andes</em></p>

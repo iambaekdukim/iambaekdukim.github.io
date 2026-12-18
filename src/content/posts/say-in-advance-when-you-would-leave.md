@@ -2,7 +2,7 @@
 title: "Say in Advance When You Would Leave"
 date: "2026-07-23T13:00:14.000Z"
 updated: "2026-10-31T10:48:15.000Z"
-excerpt: "Stay inside to make it better\" can never be proven wrong from inside. Should those who stay in AI's hardest rooms publish the conditions under which they would leave?"
+excerpt: "\"Stay inside to make it better\" can never be proven wrong from inside. Should those who stay in AI's hardest rooms publish the conditions under which they would leave?"
 tags: []
 ---
 

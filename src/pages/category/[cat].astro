@@ -1,0 +1,12 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostList from '../../components/PostList.astro';
+import { livePosts } from '../../lib';
+import { CATEGORIES, categoryOf } from '../../categories';
+export async function getStaticPaths() {
+  const posts = await livePosts();
+  return Object.keys(CATEGORIES).map(cat => ({ params: { cat }, props: { posts: posts.filter(p => categoryOf(p.id) === cat) } }));
+}
+const { cat } = Astro.params; const { posts } = Astro.props; const c = CATEGORIES[cat];
+---
+<Base title={c.name} description={c.description}><section class="hero"><h1>{c.name}</h1><p>{c.description}</p></section><PostList posts={posts} /></Base>

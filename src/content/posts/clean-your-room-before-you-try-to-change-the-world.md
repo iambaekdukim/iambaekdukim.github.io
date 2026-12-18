@@ -2,7 +2,7 @@
 title: "The Bigger the Room"
 date: "2026-03-26T13:00:16.000Z"
 updated: "2026-10-31T10:47:32.000Z"
-excerpt: "Clean your room\" is usually aimed at the worker with two jobs. Read honestly, it binds hardest the people whose rooms contain other people's walls."
+excerpt: "\"Clean your room\" is usually aimed at the worker with two jobs. Read honestly, it binds hardest the people whose rooms contain other people's walls."
 tags: []
 ---
 

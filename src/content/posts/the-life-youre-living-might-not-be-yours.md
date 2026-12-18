@@ -2,7 +2,7 @@
 title: "Two Ledgers"
 date: "2026-04-06T13:00:19.000Z"
 updated: "2026-10-31T10:47:38.000Z"
-excerpt: "Live for yourself\" promises a self without an audience. It is itself a message with an audience, and a person between cultures keeps two sets of books at once."
+excerpt: "\"Live for yourself\" promises a self without an audience. It is itself a message with an audience, and a person between cultures keeps two sets of books at once."
 tags: []
 ---
 

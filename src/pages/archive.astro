@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import { livePosts, fmt } from '../lib';
+const posts = await livePosts();
+const years = [...new Set(posts.map(p => p.data.date.getFullYear()))];
+---
+<Base title="Archive" description="Every essay published on The Andes, newest first.">
+  <section class="hero"><h1>Archive</h1><p>{posts.length} essays, newest first.</p></section>
+  {years.map(y => (
+    <>
+      <h2 class="year">{y}</h2>
+      <ul class="list">
+        {posts.filter(p => p.data.date.getFullYear() === y).map(p => (
+          <li style="padding:12px 0"><a href={`/${p.id}/`} style="color:var(--text);text-decoration:none;font-weight:600">{p.data.title}</a> <span class="meta">· {fmt(p.data.date)}</span></li>
+        ))}
+      </ul>
+    </>
+  ))}
+</Base>

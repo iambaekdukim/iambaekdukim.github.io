@@ -2,7 +2,7 @@
 title: "Places Recover. People Age in Place."
 date: "2026-04-26T13:00:25.000Z"
 updated: "2026-10-31T10:47:47.000Z"
-excerpt: "This time is no different\" is usually true of economies and usually said by people the change didn't touch. The evidence is kinder to places than to people."
+excerpt: "\"This time is no different\" is usually true of economies and usually said by people the change didn't touch. The evidence is kinder to places than to people."
 tags: []
 ---
 

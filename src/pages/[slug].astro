@@ -2,21 +2,33 @@
 import Base from '../layouts/Base.astro';
 import { render, getCollection } from 'astro:content';
 import { livePosts, fmt, minutes } from '../lib';
+import { CATEGORIES, categoryOf } from '../categories';
 export async function getStaticPaths() {
-  const posts = (await livePosts()).map(p => ({ params: { slug: p.id }, props: { entry: p, kind: 'post' } }));
+  const live = await livePosts();
+  const posts = live.map((p, i) => ({ params: { slug: p.id }, props: { entry: p, kind: 'post', newer: live[i - 1], older: live[i + 1] } }));
   const pages = (await getCollection('pages')).map(p => ({ params: { slug: p.id }, props: { entry: p, kind: 'page' } }));
   return [...posts, ...pages];
 }
-const { entry, kind } = Astro.props;
+const { entry, kind, newer, older } = Astro.props;
 const { Content } = await render(entry);
 const html = entry.body || '';
+const cat = kind === 'post' ? categoryOf(entry.id) : undefined;
 ---
-<Base title={entry.data.title} description={entry.data.excerpt} image={entry.data.image} type={kind === 'post' ? 'article' : 'website'}>
+<Base title={entry.data.title} description={entry.data.excerpt} image={entry.data.image} type={kind === 'post' ? 'article' : 'website'} date={kind === 'post' ? entry.data.date : undefined} updated={entry.data.updated}>
   <article class="post">
-    <h1 style="font-size:38px;margin:48px 0 8px">{entry.data.title}</h1>
-    {kind === 'post' && <div class="meta">{fmt(entry.data.date)} · {minutes(html)} min read</div>}
+    {cat && <div class="meta" style="margin-top:48px"><a href={`/category/${cat}/`}>{CATEGORIES[cat].name}</a></div>}
+    <h1 style={`font-size:38px;margin:${cat ? '8px' : '48px'} 0 8px`}>{entry.data.title}</h1>
+    {kind === 'post' && <div class="meta"><time datetime={entry.data.date.toISOString()}>{fmt(entry.data.date)}</time> · {minutes(html)} min read · The Andes</div>}
     {entry.data.image && <img src={entry.data.image} alt="" style="margin-top:24px" />}
     <Content />
   </article>
-  {kind === 'post' && <p style="margin-top:48px"><a href="/">← All posts</a></p>}
+  {kind === 'post' && (
+    <>
+      <div class="authorbox"><strong>The Andes</strong> is a pen name. Essays on work, trust, capital and living between countries. <a href="/about/">About this publication →</a></div>
+      <nav class="nav2">
+        <div>{older && <a href={`/${older.id}/`}><small>← Older</small>{older.data.title}</a>}</div>
+        <div class="r">{newer && <a href={`/${newer.id}/`}><small>Newer →</small>{newer.data.title}</a>}</div>
+      </nav>
+    </>
+  )}
 </Base>
