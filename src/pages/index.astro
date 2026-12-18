@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+import PostList from '../components/PostList.astro';
+import { livePosts } from '../lib';
+import { SITE } from '../config';
+const posts = await livePosts();
+---
+<Base>
+  <section class="hero"><h1>{SITE.title}</h1><p>{SITE.description}</p></section>
+  <PostList posts={posts} />
+</Base>

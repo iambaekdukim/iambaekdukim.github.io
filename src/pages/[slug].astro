@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+import { render, getCollection } from 'astro:content';
+import { livePosts, fmt, minutes } from '../lib';
+export async function getStaticPaths() {
+  const posts = (await livePosts()).map(p => ({ params: { slug: p.id }, props: { entry: p, kind: 'post' } }));
+  const pages = (await getCollection('pages')).map(p => ({ params: { slug: p.id }, props: { entry: p, kind: 'page' } }));
+  return [...posts, ...pages];
+}
+const { entry, kind } = Astro.props;
+const { Content } = await render(entry);
+const html = entry.body || '';
+---
+<Base title={entry.data.title} description={entry.data.excerpt} image={entry.data.image} type={kind === 'post' ? 'article' : 'website'}>
+  <article class="post">
+    <h1 style="font-size:38px;margin:48px 0 8px">{entry.data.title}</h1>
+    {kind === 'post' && <div class="meta">{fmt(entry.data.date)} · {minutes(html)} min read</div>}
+    {entry.data.image && <img src={entry.data.image} alt="" style="margin-top:24px" />}
+    <Content />
+  </article>
+  {kind === 'post' && <p style="margin-top:48px"><a href="/">← All posts</a></p>}
+</Base>

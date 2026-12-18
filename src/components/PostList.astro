@@ -1,0 +1,13 @@
+---
+import { fmt } from '../lib';
+const { posts } = Astro.props;
+---
+<ul class="list">
+  {posts.map((p: any) => (
+    <li>
+      <h2><a href={`/${p.id}/`}>{p.data.title}</a></h2>
+      <p>{p.data.excerpt}</p>
+      <div class="meta">{fmt(p.data.date)}</div>
+    </li>
+  ))}
+</ul>
