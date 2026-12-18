@@ -4,11 +4,11 @@ interface Props { title?: string; description?: string; path?: string; image?: s
 const { title, description = SITE.description, path = Astro.url.pathname, image, type = 'website', date, updated } = Astro.props;
 const full = title ? `${title} | ${SITE.title}` : SITE.title;
 const canonical = new URL(path, SITE.url).href;
-const og = new URL(image || SITE.cover, SITE.url).href;
+const og = new URL(image || SITE.cover, SITE.assetBase).href;
 const author = { '@type': 'Person', name: 'The Andes', url: `${SITE.url}/about/` };
 const ld = type === 'article'
   ? { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: title, description, url: canonical, image: og,
-      datePublished: date?.toISOString(), dateModified: (updated || date)?.toISOString(), author, publisher: { '@type': 'Organization', name: SITE.title, logo: { '@type': 'ImageObject', url: new URL(SITE.logo, SITE.url).href } }, mainEntityOfPage: canonical }
+      datePublished: date?.toISOString(), dateModified: (updated || date)?.toISOString(), author, publisher: { '@type': 'Organization', name: SITE.title, logo: { '@type': 'ImageObject', url: new URL(SITE.logo, SITE.assetBase).href } }, mainEntityOfPage: canonical }
   : { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.title, url: SITE.url, description: SITE.description, publisher: author };
 ---
 <!doctype html>
@@ -20,7 +20,7 @@ const ld = type === 'article'
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
   {!SITE.INDEX && <meta name="robots" content="noindex, nofollow" />}
-  <link rel="icon" href={SITE.icon} />
+  <link rel="icon" type="image/svg+xml" href={SITE.icon} />
   <link rel="alternate" type="application/rss+xml" title={SITE.title} href="/rss.xml" />
   <meta property="og:site_name" content={SITE.title} />
   <meta property="og:type" content={type} />
@@ -41,7 +41,7 @@ const ld = type === 'article'
     .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px; }
     header.site { border-bottom: 1px solid var(--line); }
     header.site .wrap { display: flex; align-items: center; justify-content: space-between; height: 72px; }
-    header.site .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 20px; color: var(--text); text-decoration: none; }
+    header.site .brand { white-space: nowrap; display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 20px; color: var(--text); text-decoration: none; }
     header.site .brand img { height: 34px; width: auto; }
     header.site nav a { margin-left: 20px; color: var(--text); text-decoration: none; font-size: 16px; }
     footer.site { border-top: 1px solid var(--line); margin-top: 80px; padding: 32px 0; color: var(--muted); font-size: 14px; }
@@ -68,6 +68,7 @@ const ld = type === 'article'
     .nav2 small { display: block; color: var(--muted); }
     .year { margin: 40px 0 0; font-size: 26px; color: var(--muted); }
     .chips a { display: inline-block; margin: 0 8px 8px 0; padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; font-size: 14px; text-decoration: none; color: var(--text); }
+    @media (max-width: 480px) { header.site nav a { margin-left: 12px; font-size: 15px; } header.site .brand { font-size: 18px; } .hero h1 { font-size: 32px; } article.post h1 { font-size: 30px !important; } }
     .pager { display: flex; justify-content: space-between; margin: 32px 0; }
   </style>
 </head>

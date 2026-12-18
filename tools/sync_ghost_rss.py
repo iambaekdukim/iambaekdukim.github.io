@@ -21,7 +21,7 @@ for it in ET.fromstring(xml).find('channel').findall('item'):
     date = parsedate_to_datetime(it.findtext('pubDate')).astimezone().isoformat()
     tags = [c.text.strip().lower() for c in it.findall('category') if c.text]
     fm = {'title': it.findtext('title') or slug, 'date': date,
-          'excerpt': re.sub(r'\s+', ' ', re.sub('<[^>]+>', '', it.findtext('description') or '')).strip()[:300],
+          'excerpt': (lambda e: e if len(e) <= 220 else e[:200].rsplit(' ', 1)[0] + '…')(H.unescape(re.sub(r'\s+', ' ', re.sub('<[^>]+>', '', it.findtext('description') or ''))).strip()),
           'tags': tags}
     p = os.path.join(out, slug + '.md')
     if os.path.exists(p):

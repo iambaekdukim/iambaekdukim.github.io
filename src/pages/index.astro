@@ -9,5 +9,6 @@ const posts = await livePosts();
 <Base>
   <section class="hero"><h1>{SITE.title}</h1><p>{SITE.description}</p><p style="margin-top:8px">Independent essays on work, trust, capital and living between countries. <a href="/about/">About →</a></p></section>
   <div class="chips">{Object.entries(CATEGORIES).map(([k, c]) => <a href={`/category/${k}/`}>{c.name}</a>)}</div>
-  <PostList posts={posts} />
+  <PostList posts={posts.slice(0, 12)} />
+  <p style="margin:32px 0;font-size:17px"><a href="/archive/">See all {posts.length} essays in the archive →</a></p>
 </Base>

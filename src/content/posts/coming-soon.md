@@ -2,7 +2,7 @@
 title: "Why My Name Means a Mountain"
 date: "2026-03-01T02:10:21.000Z"
 updated: "2026-03-02T07:52:24.000Z"
-excerpt: "There's a mountain on the border between North Korea and China called Baekdu.  It sits where two worlds meet — ancient, volcanic, and stubborn. It has survived ice ages, empires, and wars. Its mountain range runs from th"
+excerpt: "There's a mountain on the border between North Korea and China called Baekdu.  It sits where two worlds meet — ancient, volcanic, and stubborn. It has survived ice ages, empires, and wars. Its…"
 tags: ["blogs"]
 ---
 
