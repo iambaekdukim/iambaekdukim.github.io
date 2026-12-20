@@ -21,7 +21,8 @@ export const CATEGORIES: Record<string, { name: string; description: string; pos
       "the-runners-who-never-saw-the-finish",
       "japan-loosened-its-overtime-rules-who-decides-how-hard-you-work",
       "brazil-banned-the-betting-apps-the-house-was-always-built-to-win",
-      "the-clairwood-debt"
+      "the-clairwood-debt",
+      "the-partner-with-a-day-job"
     ]
   },
   "builders-and-capital": {
@@ -49,7 +50,10 @@ export const CATEGORIES: Record<string, { name: string; description: string; pos
       "the-developer-who-couldnt-stop-building",
       "sixty-eight-months-of-pay-was-not-the-point",
       "the-ai-company-that-warns-about-ai-is-going-public-read-the-risk",
-      "what-you-could-have-withheld"
+      "what-you-could-have-withheld",
+      "payment-on-arrival",
+      "the-lowest-point-of-the-season",
+      "exclusive-until-it-isnt"
     ]
   },
   "ai-and-human-work": {
@@ -79,7 +83,9 @@ export const CATEGORIES: Record<string, { name: string; description: string; pos
       "the-thought-you-didnt-notice-borrowing",
       "the-saved-hour-has-no-owner",
       "alignment-will-just-fall-out",
-      "two-letters-about-a-buyout"
+      "two-letters-about-a-buyout",
+      "the-deals-that-had-a-person-in-them",
+      "the-minutes-before-an-answer"
     ]
   },
   "ledger-of-trust": {
@@ -95,7 +101,10 @@ export const CATEGORIES: Record<string, { name: string; description: string; pos
       "voluntary-revocable",
       "the-bank-called-it-rogue",
       "a-number-without-a-date",
-      "what-the-premium-was-for"
+      "what-the-premium-was-for",
+      "clicks-are-a-kind-of-wishing",
+      "fifteen-or-ten",
+      "a-reputation-you-share-with-strangers"
     ]
   },
   "borderless": {
@@ -126,7 +135,8 @@ export const CATEGORIES: Record<string, { name: string; description: string; pos
       "the-paper-goes-home-first",
       "workers-were-called-for",
       "who-the-pause-belonged-to",
-      "the-loop-at-the-front-door"
+      "the-loop-at-the-front-door",
+      "zero-reviews"
     ]
   }
 };
